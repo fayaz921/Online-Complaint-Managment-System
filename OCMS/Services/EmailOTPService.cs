@@ -16,9 +16,9 @@ namespace OCMS.Services
                 using (var client = new SmtpClient("smtp.gmail.com", 587))
                 {
                     client.EnableSsl = true;
-                    client.Credentials = new NetworkCredential("mfayaz21703@gmail.com", "evgd nsde xlkp jryx");
+                    client.Credentials = new NetworkCredential("your email", "your app password");
 
-                    using (var mail = new MailMessage("mfayaz21703@gmail.com", toEmail))
+                    using (var mail = new MailMessage("your email", toEmail))
                     {
                         mail.Subject = "Your OTP Code Don't Share With anyone";
                         mail.Body = $"Your OTP code is: {otp}";
